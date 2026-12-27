@@ -10,3 +10,4 @@ __pycache__/
 # ignoring them here stops the leak reaching a commit but does not fix that.
 ${PWD*
 */allocation.json
+.DS_Store
